@@ -196,7 +196,7 @@
 - [OS核心層的「斷點」哲學](wiki/os-kernel-boundary) — 巨集核心vs微核心的分類學
 
 ### 文明與哲學
-- [軸心時代：文明演化的驚人巧合](readme.md) — 公元前五百年，三大文明同時覺醒
+- [軸心時代：文明演化的驚人巧合](../readme.md) — 公元前五百年，三大文明同時覺醒
 - [文明亮度：女性的社會地位](wiki/women-status-civilization) — 文明的亮度反映在女性的社會地位
 - [被誤入叢林的小白兔：真民主](wiki/real-democracy) — 民主的條件與西式民主的困境
 - [道可道非常道：語言、物理與測不準](wiki/dao-uncertainty) — 從量子力學印證老子哲學
@@ -212,9 +212,8 @@
 ## 🔗 外部連結
 
 - 📧 Email：jeniuluo@gmail.com
-- 📱 電話：+886 952 798 611
 - 🎓 [Google Scholar](https://scholar.google.com/citations?user=u1CK1FkAAAAJ)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/jeniu-lo-630580243/)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/仁佑-羅-630580243)
 - 📝 [Blog](https://jeniuluo.blogspot.com/)
 - 🐙 [GitHub](https://github.com/robertluo77)
 
