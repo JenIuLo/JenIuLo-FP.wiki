@@ -7,8 +7,8 @@
 
 **我是誰**
 
-<img hight=300 src="https://github.com/robertluo77/Robert-FP/blob/1f0af2d9e29cdfd242f27f56fda361f88e44abc4/pic/P_20200605_153023_001-cr-ex.jpg"> 
-"https://blogger.googleusercontent.com/img/b/R29vZ2xl/<img high=300 AVvXsEi9GJt_RG8nN5qAyuI3sjiTLJ3u_nbXAsw3SJY9pMU0K17Xgz48976BSKCN4u5TBZORuR4KM8w57XM7O1WWSXagigwjnBs9lK25QflQXqvfwL1gQ1UFVNWrBlAkltdTHjV_YvPDzbxA1Q8aRPlL3y5mN1Ock-DsH_Y27Jiq3B5_oh9UYCcA1kHnDDxhEXs/s3872/2011-10-08%2023-38-48.%20Zermatt.JPG">
+<img high=300 src="https://github.com/robertluo77/Robert-FP/blob/1f0af2d9e29cdfd242f27f56fda361f88e44abc4/pic/P_20200605_153023_001-cr-ex.jpg"> 
+<img high=300 "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9GJt_RG8nN5qAyuI3sjiTLJ3u_nbXAsw3SJY9pMU0K17Xgz48976BSKCN4u5TBZORuR4KM8w57XM7O1WWSXagigwjnBs9lK25QflQXqvfwL1gQ1UFVNWrBlAkltdTHjV_YvPDzbxA1Q8aRPlL3y5mN1Ock-DsH_Y27Jiq3B5_oh9UYCcA1kHnDDxhEXs/s3872/2011-10-08%2023-38-48.%20Zermatt.JPG">
 羅仁佑（Robert Jen-lu Lo），1974年生，台灣新竹縣竹北市人。國立中央大學物理博士（2010）。擁有20年以上實務經驗的研發建構者（R&D Builder）與系統整合架構師。
 
 **核心定位**
