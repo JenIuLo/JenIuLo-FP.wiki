@@ -189,23 +189,23 @@
 這裡收錄我的技術筆記與人生隨筆，持續擴充中：
 
 ### 技術筆記
-- [半導體光學筆記：NA、瑞利判據、28nm製程](wiki/semiconductor-optics) — 從瑞利判據到28nm製程的物理計算
-- [EUV光源：LPP vs SSMB vs LDP](wiki/euv-light-sources) — 三種13.5nm光源的物理與工程對比
-- [SSMB 50nm光源路線分析](wiki/ssmb-50nm-path) — 為什麼50nm可能是更聰明的選擇
-- [LiDAR原理與AGC技術](wiki/lidar-agc) — 自動增益控制與SPAD陣列
-- [OS核心層的「斷點」哲學](wiki/os-kernel-boundary) — 巨集核心vs微核心的分類學
+- [半導體光學筆記：NA、瑞利判據、28nm製程]() — 從瑞利判據到28nm製程的物理計算
+- [EUV光源：LPP vs SSMB vs LDP]() — 三種13.5nm光源的物理與工程對比
+- [SSMB 50nm光源路線分析]() — 為什麼50nm可能是更聰明的選擇
+- [LiDAR原理與AGC技術]() — 自動增益控制與SPAD陣列
+- [OS核心層的「斷點」哲學]() — 巨集核心vs微核心的分類學
 
 ### 文明與哲學
-- [軸心時代：文明演化的驚人巧合](https://github.com/robertluo77/Robert-FP/blob/8df065838bddff497242b31c756845dc95bf98f1/articles/MY260801-%20%E6%96%87%E6%98%8E%E6%BC%94%E5%8C%96%E7%9A%84%E9%A9%9A%E4%BA%BA%E5%B7%A7%E5%90%88%EF%BC%9A%E8%BB%B8%E5%BF%83%E6%99%82%E4%BB%A3%EF%BC%88Axial%20Age%EF%BC%89%EF%BC%8C%E6%98%AF%E5%90%A6%E6%9C%89%E9%9A%BB%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E6%89%8B%EF%BC%9F.txt) — 公元前五百年，三大文明同時覺醒
-- [文明亮度：女性的社會地位](wiki/women-status-civilization) — 文明的亮度反映在女性的社會地位
-- [被誤入叢林的小白兔：真民主](wiki/real-democracy) — 民主的條件與西式民主的困境
-- [道可道非常道：語言、物理與測不準](wiki/dao-uncertainty) — 從量子力學印證老子哲學
-- [無實以虛，似游魂；以實御虛，化萬千](wiki/virtual-real-strategy) — 虛實相生的大國博弈
+- [軸心時代：文明演化的驚人巧合](https://github.com/robertluo77/Robert-FP/blob/00429ee656cb9479ac6a65ea6a7da5173105cd50/articles/MY260801-%20%E6%96%87%E6%98%8E%E6%BC%94%E5%8C%96%E7%9A%84%E9%A9%9A%E4%BA%BA%E5%B7%A7%E5%90%88%EF%BC%9A%E8%BB%B8%E5%BF%83%E6%99%82%E4%BB%A3%EF%BC%88Axial%20Age%EF%BC%89%EF%BC%8C%E6%98%AF%E5%90%A6%E6%9C%89%E9%9A%BB%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E6%89%8B%EF%BC%9F.md) — 公元前五百年，三大文明同時覺醒
+- [文明亮度：女性的社會地位](https://github.com/robertluo77/Robert-FP/blob/00429ee656cb9479ac6a65ea6a7da5173105cd50/articles/MY260814-%E6%96%87%E6%98%8E%E4%BA%AE%E5%BA%A6---%E5%A5%B3%E6%80%A7%E7%9A%84%E7%A4%BE%E6%9C%83%E5%9C%B0%E4%BD%8D.md) — 文明的亮度反映在女性的社會地位
+- [被誤入叢林的小白兔：真民主](https://github.com/robertluo77/Robert-FP/blob/00429ee656cb9479ac6a65ea6a7da5173105cd50/articles/MY260814-%E8%A2%AB%E8%AA%A4%E5%85%A5%E5%8F%A2%E6%9E%97%E7%9A%84%E5%B0%8F%E7%99%BD%E5%85%8D---%E7%9C%9F%E6%B0%91%E4%B8%BB%20.md) — 民主的條件與西式民主的困境
+- [道可道非常道：語言、物理與測不準]() — 從量子力學印證老子哲學
+- [無實以虛，似游魂；以實御虛，化萬千]() — 虛實相生的大國博弈
 
 ### 人生記錄
-- [從日文迷到中華回歸](wiki/cultural-journey) — 我的文化認同之路（1984–2026）
-- [為什麼我選擇留在學術界那麼久](wiki/why-academia-long) — 易於滿足與系統狂熱的拉鋸
-- [求職反思：頂級技術卡在生存關卡](wiki/career-barrier) — 同步輻射中心的困境與突圍
+- [從日文迷到中華回歸]() — 我的文化認同之路（1984–2026）
+- [為什麼我選擇留在學術界那麼久]() — 易於滿足與系統狂熱的拉鋸
+- [求職反思：頂級技術卡在生存關卡]() — 同步輻射中心的困境與突圍
 
 ---
 
