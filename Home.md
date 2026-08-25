@@ -74,7 +74,7 @@
 
 ---
 
-## 📚 經歷
+## 📚 [經歷](wiki/education-experiences)
 
 ### 🎓 學歷
 | 時間 | 學校 | 學位 |
