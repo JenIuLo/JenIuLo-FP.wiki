@@ -8,7 +8,7 @@
 **我是誰**
 <div style="display: flex; align-items: center; gap: 20px;">
   <!-- 左側圖片（可自由調整 width） -->
-  <img height=300 src="https://github.com/robertluo77/Robert-FP/blob/1f0af2d9e29cdfd242f27f56fda361f88e44abc4/pic/P_20200605_153023_001-cr-ex.jpg"> 
+  <img height=250 src="https://github.com/robertluo77/Robert-FP/blob/1f0af2d9e29cdfd242f27f56fda361f88e44abc4/pic/P_20200605_153023_001-cr-ex.jpg"> 
   
   <!-- 右側介紹文 -->
   <div>
