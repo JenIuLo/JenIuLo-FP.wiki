@@ -6,17 +6,9 @@
 ## 📌 關於我（首頁）
 
 **我是誰**
-<div style="display: flex; align-items: center; gap: 20px;">
-  <!-- 左側圖片 -->
-  <img height="200" alt="示意圖" style="flex-shrink: 1;" src="https://github.com/robertluo77/Robert-FP/blob/1f0af2d9e29cdfd242f27f56fda361f88e44abc4/pic/P_20200605_153023_001-cr-ex.jpg">
+ <img height="200" alt="示意圖" style="flex-shrink: 1;" src="https://github.com/robertluo77/Robert-FP/blob/1f0af2d9e29cdfd242f27f56fda361f88e44abc4/pic/P_20200605_153023_001-cr-ex.jpg">
   
-  <!-- 右側介紹文 -->
-  <div style="flex-grow: 1;">
-    <p>羅仁佑 (Robert Jen-lu Lo)，1974年生，台灣新竹縣竹北市人。國立中央大學物理博士 (2010)。擁有20年以上實務經驗的研發建構者 (R&D Builder) 與系統整合架構師。</p>
-  </div>
-</div>
-
-
+羅仁佑 (Robert Jen-lu Lo)，1974台灣桃園出生。國立中央大學物理博士 (2010)。擁有20年以上實務經驗的研發建構者 (R&D Builder) 與系統整合架構師。
 
 **核心定位**
 
