@@ -196,7 +196,7 @@
 - [OS核心層的「斷點」哲學](wiki/os-kernel-boundary) — 巨集核心vs微核心的分類學
 
 ### 文明與哲學
-- [軸心時代：文明演化的驚人巧合](../) — 公元前五百年，三大文明同時覺醒
+- [軸心時代：文明演化的驚人巧合](https://github.com/robertluo77/Robert-FP/blob/8df065838bddff497242b31c756845dc95bf98f1/articles/MY260801-%20%E6%96%87%E6%98%8E%E6%BC%94%E5%8C%96%E7%9A%84%E9%A9%9A%E4%BA%BA%E5%B7%A7%E5%90%88%EF%BC%9A%E8%BB%B8%E5%BF%83%E6%99%82%E4%BB%A3%EF%BC%88Axial%20Age%EF%BC%89%EF%BC%8C%E6%98%AF%E5%90%A6%E6%9C%89%E9%9A%BB%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E6%89%8B%EF%BC%9F.txt) — 公元前五百年，三大文明同時覺醒
 - [文明亮度：女性的社會地位](wiki/women-status-civilization) — 文明的亮度反映在女性的社會地位
 - [被誤入叢林的小白兔：真民主](wiki/real-democracy) — 民主的條件與西式民主的困境
 - [道可道非常道：語言、物理與測不準](wiki/dao-uncertainty) — 從量子力學印證老子哲學
