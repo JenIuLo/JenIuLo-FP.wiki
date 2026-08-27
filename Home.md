@@ -7,7 +7,7 @@
 
 **我是誰**
 
-<img height="200" alt="示意圖" style="flex-shrink: 1;" src="https://github.com/robertluo77/Robert-FP/blob/main/articles/pics/P_20200605_153023_001-cr-ex.jpg">
+<img height="200" alt="示意圖" style="flex-shrink: 1;" src="https://github.com/jeniuluo/jeniuluo-FP/blob/main/articles/pics/P_20200605_153023_001-cr-ex.jpg">
   
 羅仁佑 (Robert Jen-lu Lo)，1974台灣桃園出生。國立中央大學物理博士 (2010)。擁有20年以上實務經驗的研發建構者 (R&D Builder) 與系統整合架構師。
 
