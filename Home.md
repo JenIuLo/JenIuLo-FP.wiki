@@ -10,7 +10,7 @@
 [![AI](https://img.shields.io/badge/AI-定位-green)](#ai-me)
 [![經歷](https://img.shields.io/badge/經歷-20%2B_年_R%26D-green)](PDFs/CV-羅仁佑-260810.pdf)
 
-
+> AI即來，我便用之。用AI看人生，既全且深；厚底無偽，盡透人生
 > 這裡存放我的思考沉澱與 AI 協作記錄。  
 > 每一篇文章都經過 Git 時間戳記錨定，確保原創性與創作歷程的完整性。
 ---
