@@ -128,5 +128,3 @@ https://chat.deepseek.com/share/sz09j6uupe7gyyycd4
 [![mail](https://img.shields.io/badge/Email-JenIuLuo-orange)](mailto:jeniuluo@gmail.com)
 
 ---
-
-> *「道可道，非常道。但還是想寫下來。」*
