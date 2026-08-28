@@ -120,7 +120,7 @@ https://chat.deepseek.com/share/sz09j6uupe7gyyycd4
 ## [📝 筆記與思緒（Wiki子頁面）](06.📝筆記與思緒)
 
 
-## 🔗 外部連結
+## 🔗 我的其他連結
 
 [![GitHub](https://img.shields.io/badge/GitHub-JenIuLo-blue)](https://github.com/JenIuLo)
 [![學術](https://img.shields.io/badge/學術-JenIu%20Lo-blue)](https://scholar.google.com/citations?user=u1CK1FkAAAAJ)
