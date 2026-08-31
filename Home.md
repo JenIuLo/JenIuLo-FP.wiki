@@ -19,16 +19,15 @@
 
 ## <a name="about-me"></a>📌 關於我（首頁）
 
-
 <table style="border: none; border-collapse: collapse; width: 100%;">
   <!-- 第一列：照片與簡介 -->
   <tr style="border: none;">
     <td width="30%" valign="top" style="border: none; padding-bottom: 20px;">
-      <img src="https://github.com/JenIuLo/JenIuLo-FP/blob/main/articles/pics/P_20200605_153023_001-cr-ex.jpg" alt="大頭照" width="100%">
+      <img src="articles/pics/P_20200605_153023_001-cr-ex.jpg" alt="大頭照" width="100%">
     </td>
     <td width="70%" valign="top" style="border: none; padding-bottom: 20px;">
       <p>🌱1974台灣桃園出生</p>
-       <ul>        
+      <ul>        
         <li>📚國立中央大學物理博士 (2010畢)</li>
         <li>📚國立台灣大學物理 (1998肄)</li>
         <li>📚國立交通大學土木 (1993肄)</li>
@@ -66,9 +65,9 @@
   </tr>
 </table>
 
----
 
-精於從零到一，打造過許多極紫外光（EUV/VUV）先進光學系統，超高真空（UHV）實驗站。除了在學術領域擁有70+篇SCI論文（引用950+次，h-index 18），亦具有工業級的核心優勢---系統級 的 跨領域 故障排除 與 瓶頸突破。目的、效率與成本，每次皆是設計的考量。超高的問題解析力，能協助企業降低成本、提升良率，攻克關鍵的瓶頸。具第一理論的思想模式和高維度的戰略觀，是為系統戰略家、通觀者、跨界築構者和 哲學實證家。
+精於從零到一，打造過許多極紫外光（EUV/VUV）先進光學系統，超高真空（UHV）實驗站。除了在學術領域擁有70+篇SCI論文（引用950+次，h-index 18），亦具有工業級的核心優勢---**系統級 的 跨領域 故障排除 與 瓶頸突破**。目的、效率與成本，每次皆是設計的考量。超高的問題解析力，能協助企業降低成本、提升良率，攻克關鍵的瓶頸。具第一理論的思想模式和高維度的戰略觀，是為系統戰略家、通觀者、跨界築構者和 哲學實證家。
+
 ---
 
 ## <a name="ai-me"></a>🔥 獨創 --- 🌏用AI看人生
