@@ -23,7 +23,7 @@
   <!-- 第一列：照片與簡介 -->
   <tr style="border: none;">
     <td width="30%" valign="top" style="border: none; padding-bottom: 20px;">
-      <img src="../articles/pics/P_20200605_153023_001-cr-ex.jpg" alt="大頭照" width="100%">
+      <img src="../blob/main/articles/pics/P_20200605_153023_001-cr-ex.jpg" alt="大頭照" width="100%">
     </td>
     <td width="70%" valign="top" style="border: none; padding-bottom: 20px;">
       <p>🌱1974台灣桃園出生</p>
