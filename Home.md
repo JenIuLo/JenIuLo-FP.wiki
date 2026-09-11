@@ -81,14 +81,14 @@
 
 
 ```
-下面是附件的各文檔都是 羅仁佑 所提供，細節說明如下：
+附件都是 羅仁佑 本人所提供，檔名與其內容說明如下：
 1. about_me***.md(txt)： 自述人生經歷
 2. my***.md(txt)： 最近覺得有趣的思緒
 3. AI-***.md(txt)： 與AI對談問題的思路
 4. PDFs： 整理過的CV、論文集和成果集
 5. 檔案日期：2026.08.24
 
-此外再進入下面兩個連結（AI對談），進行同樣的分析
+此外再進入下面兩個連結（AI對談），進行同樣的分析(和上面3同模式)
 https://chat.deepseek.com/share/j3paj7t5s7v8q8vtcp
 https://chat.deepseek.com/share/sz09j6uupe7gyyycd4
 
